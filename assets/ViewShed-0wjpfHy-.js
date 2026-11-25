@@ -1,4 +1,4 @@
-import{C as p,a as i,b as _,d as g,e as y,T as z,M as D,r as c,j as d,c as A}from"./index-DfV9GFzW.js";import{c as w,d as L,P as E,e as b,f as T,E as R,W as U,V as B}from"./tileset3d-y_6YzFPy.js";import{u as O}from"./useTileset-DNJx9j26.js";import{B as x}from"./button-BQadhM4g.js";import"./index-Dfvac9Sf.js";import"./Compact-CAvIagVC.js";const V=`
+import{C as p,a as i,b as _,d as g,e as y,T as z,M as D,r as c,j as d,c as A}from"./index-Bc6Bw5bU.js";import{c as w,d as L,P as E,e as b,f as T,E as R,W as U,V as B}from"./tileset3d-CjiFg699.js";import{u as O}from"./useTileset-DBqC4JCt.js";import{B as x}from"./button-BlNhcQY0.js";import"./index-DE6uBTTA.js";import"./Compact-DSokYrQY.js";const V=`
 #define USE_NORMAL_SHADING
 uniform float view_distance; // Maximum distance for shadow effect
 uniform vec3 viewArea_color; // Color for visible areas

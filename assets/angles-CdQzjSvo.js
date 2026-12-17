@@ -1,0 +1,1 @@
+const s=Math.PI,O=Math.PI*2,o=Math.PI/2,I=Math.PI/4,n=-o,c=-I,a=0,t=s,T=O,E=o,M=n,i=c,P=t/180,R=180/t;function r(_){return _===void 0?void 0:_*P}function U(_){return _===void 0?void 0:_*R}export{M,E as P,T,a as Z,O as a,i as b,r as d,U as r};
